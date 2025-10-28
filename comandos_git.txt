@@ -1,8 +1,8 @@
-git init .              -> cia um repo git na pasta atual
-git status              -> mostra o status do trabalho (de cada arquivo)
-git add name_arquivo    -> adiciona aarquivo para ser commitado
-it commit -m "msg"      -> faz commit do que estava para ser commitado
-git log                 -> mostra todo o histórico de commit
+git init .              -> Cria um repo git na pasta atual
+git status              -> Mostra o status do trabalho (de cada arquivo)
+git add name_arquivo    -> Adiciona aarquivo para ser commitado
+it commit -m "msg"      -> Faz commit do que estava para ser commitado
+git log                 -> Mostra todo o histórico de commit
 
 ##Fluxo de trabalho
 1. criar o diretorio (pasta) do projeto
